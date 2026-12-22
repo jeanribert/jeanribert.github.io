@@ -62,11 +62,16 @@ summary::after { content: "+"; margin-left: 7px }
 details[open] summary::after { content: "\2212" }
 summary:hover { text-decoration: underline }
 details p { color: var(--ink); background: light-dark(#eef5f1, #1a2a22); border-radius: 8px; padding: 14px 18px; margin: 2px 0 8px }
-.oa { color: var(--link); font-weight: 600; margin-left: 8px; white-space: nowrap }
+.oa { color: var(--link); font-weight: 600; margin: 0 8px 0 4px; white-space: nowrap }
+.pubs li > a.oa { font-size: 16px; margin-left: 0 }
 
-.res li { border-top: 1px solid var(--line); padding: 14px 0; display: grid; gap: 4px 30px }
-.res a { font-weight: 600 }
-.res span { color: var(--soft) }
+#talks h3 { margin: 30px 0 10px }
+.talks { margin-bottom: 18px }
+.talks li { border-top: 1px solid var(--line); padding: 14px 0; display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 16px }
+.talks b { color: var(--soft); font-weight: 400 }
+.talks strong { display: block; font-size: 18px; font-weight: 600; line-height: 1.35 }
+.talks span { color: var(--soft) }
+
 
 .cv { display: grid; gap: 0 56px }
 .dl { grid-column: 1 / -1; margin-bottom: 26px }
@@ -88,11 +93,10 @@ footer a { color: #fff }
   .themes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 }
 @media (min-width: 900px) {
-  section:not(.people) { grid-template-columns: 230px minmax(0, 1fr) }
+  section:not(.people) { grid-template-columns: 272px minmax(0, 1fr) }
   .people dl { grid-template-columns: repeat(4, minmax(0, 1fr)) }
   .people ul { grid-template-columns: repeat(3, minmax(0, 1fr)) }
-  .res li { grid-template-columns: 1fr 1fr }
-  .cv { grid-template-columns: 1fr 1fr }
+    .cv { grid-template-columns: 1fr 1fr }
 }
 @media (min-width: 1000px) {
   .intro { grid-template-columns: repeat(2, minmax(0, 1fr)) }
