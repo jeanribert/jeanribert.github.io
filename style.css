@@ -44,7 +44,7 @@ section { max-width: 1240px; margin: auto; padding: 64px 26px 0; display: grid; 
 .people { max-width: none; background: var(--wheat); color: var(--wheat-ink); margin-top: 64px; padding-block: 48px; padding-inline: max(26px, calc((100vw - 1188px) / 2)) }
 .people dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px }
 .people dt { font-size: clamp(42px, 6vw, 66px); font-weight: 800; line-height: 1 }
-.people dd { max-width: 24ch; line-height: 1.35; margin-top: 6px }
+.people dd { max-width: 34ch; line-height: 1.35; margin-top: 6px }
 .people ul { display: grid; gap: 18px 30px }
 .people li { line-height: 1.4; max-width: 42ch }
 .people li b { display: block; font-size: 18px }
@@ -95,7 +95,7 @@ footer a { color: #fff }
 }
 @media (min-width: 900px) {
   section:not(.people) { grid-template-columns: 272px minmax(0, 1fr) }
-  .people dl { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  .people dl { grid-template-columns: repeat(3, minmax(0, 1fr)) }
   .people ul { grid-template-columns: repeat(3, minmax(0, 1fr)) }
     .cv { grid-template-columns: 1fr 1fr }
 }
