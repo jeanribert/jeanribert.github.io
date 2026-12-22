@@ -45,12 +45,17 @@ section { max-width: 1240px; margin: auto; padding: 64px 26px 0; display: grid; 
 .people dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px }
 .people dt { font-size: clamp(42px, 6vw, 66px); font-weight: 800; line-height: 1 }
 .people dd { max-width: 24ch; line-height: 1.35; margin-top: 6px }
+.people ul { display: grid; gap: 18px 30px }
+.people li { line-height: 1.4; max-width: 42ch }
+.people li b { display: block; font-size: 18px }
+.people h3:not(:first-of-type) { margin-top: 18px }
 
 .pubs h4 { font-size: 17px; color: var(--soft); margin: 24px 0 10px }
 .pubs h3:not(:first-child) { margin: 44px 0 18px }
 .pubs li { margin-bottom: 18px; max-width: 78ch; color: var(--soft); font-size: 16px }
 .pubs li > a, .t { font-size: 18px; font-weight: 600; line-height: 1.35 }
 .pubs b, .t { color: var(--ink) }
+.oa { color: var(--link); font-weight: 600; margin-left: 8px; white-space: nowrap }
 
 .res li { border-top: 1px solid var(--line); padding: 14px 0; display: grid; gap: 4px 30px }
 .res a { font-weight: 600 }
@@ -75,6 +80,7 @@ footer a { color: #fff }
 @media (min-width: 900px) {
   section:not(.people) { grid-template-columns: 230px minmax(0, 1fr) }
   .people dl { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  .people ul { grid-template-columns: repeat(3, minmax(0, 1fr)) }
   .res li { grid-template-columns: 1fr 1fr }
   .cv { grid-template-columns: 1fr 1fr }
 }
