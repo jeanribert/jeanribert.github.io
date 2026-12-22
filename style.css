@@ -62,6 +62,9 @@ section { max-width: 1240px; margin: auto; padding: 64px 26px 0; display: grid; 
 .res span { color: var(--soft) }
 
 .cv { display: grid; gap: 0 56px }
+.dl { grid-column: 1 / -1; margin-bottom: 26px }
+.dl a { display: inline-block; background: var(--sign); color: #fff; font-weight: 700; text-decoration: none; padding: 11px 20px; border-radius: 8px }
+.dl a:hover { text-decoration: underline }
 .cv h3 { margin: 0 0 12px }
 .cv dl { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px 16px; margin-bottom: 34px }
 .cv dt { color: var(--soft) }
