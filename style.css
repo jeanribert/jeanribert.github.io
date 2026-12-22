@@ -1,0 +1,91 @@
+/* Colors: change them here and the whole site follows.
+   In light-dark(a, b), a is for light mode and b is for dark mode. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #101b16);
+  --ink: light-dark(#1c2a23, #e8f0eb);
+  --soft: light-dark(#4d5c54, #a9bab0);
+  --line: light-dark(#ccd6d0, #33463c);
+  --link: light-dark(#0a5c42, #7fd3b0);
+  --sign: #0a5c42;
+  --wheat: light-dark(#f1cf63, #4a3f16);
+  --wheat-ink: light-dark(#23301f, #f8e7ad);
+}
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }
+
+* { box-sizing: border-box; min-width: 0 }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 Overpass, "Segoe UI", Arial, sans-serif; overflow-x: clip }
+h1, h2, h3, h4 { line-height: 1.12; margin: 0; text-wrap: balance }
+h2 { font-size: 34px; font-weight: 800 }
+h3 { font-size: 21px; font-weight: 700 }
+p { margin: 0 0 14px; max-width: 66ch }
+a { color: var(--link); text-underline-offset: 3px }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #f2c230; outline-offset: 3px }
+ul { list-style: none; margin: 0; padding: 0 }
+dl, dd { margin: 0 }
+.lead { font-size: 21px; line-height: 1.4 }
+.skip { position: absolute; left: -999px }
+.skip:focus { left: 16px; top: 16px; background: #fff; color: #000; padding: 10px; z-index: 2 }
+
+/* Header: a road sign beside the landscape */
+header { display: grid; background: var(--sign); color: #fff }
+.sign { padding: 14px }
+.face { border: 3px solid #fff; border-radius: 18px; height: 100%; padding: 32px 26px 22px; display: flex; flex-direction: column; justify-content: center }
+h1 { font-size: clamp(40px, 5.2vw, 64px); font-weight: 800; margin-bottom: 18px }
+.face p { max-width: 34em }
+nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 12px }
+nav a { color: #fff; font-weight: 700; padding: 10px 0 }
+.land { display: block; width: 100%; height: auto; font-family: inherit }
+
+section { max-width: 1240px; margin: auto; padding: 64px 26px 0; display: grid; gap: 26px }
+.themes { display: grid; gap: 30px 44px }
+.themes h3 { margin-bottom: 8px }
+
+.people { max-width: none; background: var(--wheat); color: var(--wheat-ink); margin-top: 64px; padding-block: 48px; padding-inline: max(26px, calc((100vw - 1188px) / 2)) }
+.people dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px }
+.people dt { font-size: clamp(42px, 6vw, 66px); font-weight: 800; line-height: 1 }
+.people dd { max-width: 24ch; line-height: 1.35; margin-top: 6px }
+
+.pubs h4 { font-size: 17px; color: var(--soft); margin: 24px 0 10px }
+.pubs h3:not(:first-child) { margin: 44px 0 18px }
+.pubs li { margin-bottom: 18px; max-width: 78ch; color: var(--soft); font-size: 16px }
+.pubs li > a, .t { font-size: 18px; font-weight: 600; line-height: 1.35 }
+.pubs b, .t { color: var(--ink) }
+
+.res li { border-top: 1px solid var(--line); padding: 14px 0; display: grid; gap: 4px 30px }
+.res a { font-weight: 600 }
+.res span { color: var(--soft) }
+
+.cv { display: grid; gap: 0 56px }
+.cv h3 { margin: 0 0 12px }
+.cv dl { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px 16px; margin-bottom: 34px }
+.cv dt { color: var(--soft) }
+
+footer { background: var(--sign); color: #fff; margin-top: 64px }
+footer div { max-width: 1240px; margin: auto; padding: 52px 26px 36px }
+footer h2 { margin-bottom: 12px }
+footer a { color: #fff }
+.links { display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 700; max-width: none }
+.links a { padding: 8px 0 }
+.small { font-size: 15px; margin: 22px 0 0 }
+
+@media (min-width: 640px) {
+  .land { max-height: 440px }
+  .themes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (min-width: 900px) {
+  section:not(.people) { grid-template-columns: 230px minmax(0, 1fr) }
+  .people dl { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  .res li { grid-template-columns: 1fr 1fr }
+  .cv { grid-template-columns: 1fr 1fr }
+}
+@media (min-width: 1000px) {
+  header { grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); height: clamp(540px, 80vh, 660px) }
+  .face { padding: 36px 44px }
+  .land { height: 100%; max-height: none }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+@media print { .land, nav { display: none } header, footer { color: #000; background: none } footer a { color: #000 } }
