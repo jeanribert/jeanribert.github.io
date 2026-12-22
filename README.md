@@ -1,4 +1,4 @@
-# Jean Ribert Francois: personal website
+# Jean R. Francois: personal website
 
 Source code for my academic website, https://jeanribert.github.io
 
