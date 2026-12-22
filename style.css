@@ -30,15 +30,12 @@ dl, dd { margin: 0 }
 .skip { position: absolute; left: -999px }
 .skip:focus { left: 16px; top: 16px; background: #fff; color: #000; padding: 10px; z-index: 2 }
 
-/* Header: a road sign beside the landscape */
-header { display: grid; background: var(--sign); color: #fff }
-.sign { padding: 14px }
-.face { border: 3px solid #fff; border-radius: 18px; height: 100%; padding: 32px 26px 22px; display: flex; flex-direction: column; justify-content: center }
-h1 { font-size: clamp(40px, 5.2vw, 64px); font-weight: 800; margin-bottom: 18px }
-.face p { max-width: 34em }
-nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 12px }
-nav a { color: #fff; font-weight: 700; padding: 10px 0 }
-.land { display: block; width: 100%; height: auto; font-family: inherit }
+/* Header: a landscape banner above the name */
+.land { display: block; width: 100%; height: clamp(150px, 20vw, 270px) }
+.intro { max-width: 1240px; margin: auto; padding: 36px 26px 0; display: grid; gap: 16px 40px }
+h1 { font-size: clamp(38px, 4.5vw, 58px); font-weight: 800 }
+nav { display: flex; flex-wrap: wrap; gap: 0 24px }
+nav a { font-weight: 700; padding: 10px 0 }
 
 section { max-width: 1240px; margin: auto; padding: 64px 26px 0; display: grid; gap: 26px }
 .themes { display: grid; gap: 30px 44px }
@@ -73,7 +70,6 @@ footer a { color: #fff }
 .small { font-size: 15px; margin: 22px 0 0 }
 
 @media (min-width: 640px) {
-  .land { max-height: 440px }
   .themes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 }
 @media (min-width: 900px) {
@@ -83,9 +79,8 @@ footer a { color: #fff }
   .cv { grid-template-columns: 1fr 1fr }
 }
 @media (min-width: 1000px) {
-  header { grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); height: clamp(540px, 80vh, 660px) }
-  .face { padding: 36px 44px }
-  .land { height: 100%; max-height: none }
+  .intro { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  nav { grid-column: 1 / -1 }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
-@media print { .land, nav { display: none } header, footer { color: #000; background: none } footer a { color: #000 } }
+@media print { .land, nav { display: none } footer { color: #000; background: none } footer a { color: #000 } }
