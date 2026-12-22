@@ -42,6 +42,9 @@ nav a { font-weight: 700; padding: 10px 0 }
 section { max-width: 1240px; margin: auto; padding: 64px 26px 0; display: grid; gap: 26px }
 .themes { display: grid; gap: 30px 44px }
 .themes h3 { margin-bottom: 8px }
+.themes p { max-width: 74ch }
+.themes .q { font-weight: 600; margin-bottom: 8px }
+.themes .more { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px }
 
 .people { max-width: none; background: var(--wheat); color: var(--wheat-ink); margin-top: 64px; padding-block: 48px; padding-inline: max(26px, calc((100vw - 1188px) / 2)) }
 .people dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px }
@@ -93,7 +96,6 @@ footer a { color: #fff }
 .small { font-size: 15px; margin: 22px 0 0 }
 
 @media (min-width: 640px) {
-  .themes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 }
 @media (min-width: 900px) {
   section:not(.people) { grid-template-columns: 272px minmax(0, 1fr) }
