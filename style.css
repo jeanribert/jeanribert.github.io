@@ -34,6 +34,8 @@ dl, dd { margin: 0 }
 .land { display: block; width: 100%; height: clamp(150px, 20vw, 270px) }
 .intro { max-width: 1240px; margin: auto; padding: 36px 26px 0; display: grid; gap: 16px 40px }
 h1 { font-size: clamp(38px, 4.5vw, 58px); font-weight: 800 }
+.role { margin: 12px 0 0; max-width: 32em }
+.intro .lead { margin: 6px 0 0 }
 nav { display: flex; flex-wrap: wrap; gap: 0 24px }
 nav a { font-weight: 700; padding: 10px 0 }
 
