@@ -66,6 +66,7 @@ details p { color: var(--ink); background: light-dark(#eef5f1, #1a2a22); border-
 .pubs li > a.oa { font-size: 16px; margin-left: 0 }
 
 #talks h3 { margin: 30px 0 10px }
+#talks h3:first-child { margin-top: 6px }
 .talks { margin-bottom: 18px }
 .talks li { border-top: 1px solid var(--line); padding: 14px 0; display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 16px }
 .talks b { color: var(--soft); font-weight: 400 }
